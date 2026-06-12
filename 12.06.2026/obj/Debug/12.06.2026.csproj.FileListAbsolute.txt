@@ -1,0 +1,7 @@
+C:\Users\User\Documents\9b\12.06.2026\bin\Debug\12.06.2026.exe.config
+C:\Users\User\Documents\9b\12.06.2026\bin\Debug\12.06.2026.exe
+C:\Users\User\Documents\9b\12.06.2026\bin\Debug\12.06.2026.pdb
+C:\Users\User\Documents\9b\12.06.2026\obj\Debug\12.06.2026.csproj.AssemblyReference.cache
+C:\Users\User\Documents\9b\12.06.2026\obj\Debug\12.06.2026.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\9b\12.06.2026\obj\Debug\12.06.2026.exe
+C:\Users\User\Documents\9b\12.06.2026\obj\Debug\12.06.2026.pdb
